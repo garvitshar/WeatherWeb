@@ -1,0 +1,40 @@
+[33mcommit 23eda70278f1bc7293a6916a2a5bdf02483181ae[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: garvitshar <unboxroutine@gmail.com>
+Date:   Wed Feb 11 19:59:16 2026 +0530
+
+    Stop tracking videos folder
+
+ content/clearSky.mp4     | Bin [31m361233289[m -> [32m0[m bytes
+ content/cloudy.mp4       | Bin [31m21989227[m -> [32m0[m bytes
+ content/hello.gitignore  |   0
+ content/mist.mp4         | Bin [31m10807802[m -> [32m0[m bytes
+ content/rain.mp4         | Bin [31m151991570[m -> [32m0[m bytes
+ content/snow.mp4         | Bin [31m38451226[m -> [32m0[m bytes
+ content/thunderStorm.mp4 | Bin [31m1219773[m -> [32m0[m bytes
+ 7 files changed, 0 insertions(+), 0 deletions(-)
+
+[33mcommit 9af31ab34f204c0db1e3015f30b4146383f006f9[m
+Author: garvitshar <unboxroutine@gmail.com>
+Date:   Wed Feb 11 19:48:50 2026 +0530
+
+    project done
+
+ content/hello.gitignore | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+[33mcommit 34feb308bc7d770345b76faefbeee1e016c534ec[m
+Author: garvitshar <unboxroutine@gmail.com>
+Date:   Wed Feb 11 18:34:01 2026 +0530
+
+    Project Done
+
+ content/clearSky.mp4     | Bin [31m0[m -> [32m361233289[m bytes
+ content/cloudy.mp4       | Bin [31m0[m -> [32m21989227[m bytes
+ content/mist.mp4         | Bin [31m0[m -> [32m10807802[m bytes
+ content/rain.mp4         | Bin [31m0[m -> [32m151991570[m bytes
+ content/snow.mp4         | Bin [31m0[m -> [32m38451226[m bytes
+ content/thunderStorm.mp4 | Bin [31m0[m -> [32m1219773[m bytes
+ index.html               |  63 [32m+++++++++++++++[m
+ script.js                | 162 [32m+++++++++++++++++++++++++++++++++++++[m
+ style.css                | 202 [32m+++++++++++++++++++++++++++++++++++++++++++++++[m
+ 9 files changed, 427 insertions(+)

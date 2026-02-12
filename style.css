@@ -1,0 +1,215 @@
+/* ------------------ ROOT & RESET ------------------ */
+:root {
+  --primary: #272727;
+  --bg: #f4f6fb;
+  --card-bg: #ffffff;
+  --text-dark: #1f2933;
+  --text-light: #6b7280;
+  --border: #e5e7eb;
+  --radius: 14px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+#bgVideo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;   /* Important */
+    z-index: -1;
+}
+
+/* ------------------ NAVBAR ------------------ */
+.navbar {
+  background: linear-gradient(135deg, #a55425, #a967c7);
+  opacity: 0.6;
+  padding: 16px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.navbar input {
+  padding: 10px 14px;
+  width: 220px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* ------------------ LAYOUT ------------------ */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+/* ------------------ CURRENT WEATHER ------------------ */
+.current-weather {
+  padding: 36px;
+  border-radius: var(--radius);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+  margin-bottom: 32px;
+   background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 15px;
+    
+    
+}
+
+.current-weather h2 {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.date {
+  color: var(--text-light);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.temp {
+  font-size: 64px;
+  font-weight: 700;
+  margin: 14px 0;
+}
+
+.condition {
+  font-size: 16px;
+  color: var(--text-light);
+}
+
+.current-weather img {
+  width: 120px;
+  height: 120px;
+}
+
+/* ------------------ INFO CARDS ------------------ */
+.info {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.card {
+  color: black;
+  padding: 22px;
+  border-radius: var(--radius);
+  text-align: center;
+  border: 1px solid var(--border);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+   background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); 
+    border-radius: 15px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card span {
+  display: block;
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* ------------------ FORECAST ------------------ */
+.forecast {
+  padding: 28px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+   background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); 
+    border-radius: 15px;
+}
+
+.forecast h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.forecast-row div {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 15px;
+}
+
+.forecast-row div:last-child {
+  border-bottom: none;
+}
+
+/* ------------------ FOOTER ------------------ */
+footer {
+  text-align: center;
+  padding: 28px 10px;
+  margin-top: 40px;
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+@media (max-width: 900px) {
+  .info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 14px 24px;
+  }
+
+  .current-weather {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .temp {
+    font-size: 52px;
+  }
+}
+
+@media (max-width: 480px) {
+  .info {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar input {
+    width: 160px;
+  }
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video autoplay muted loop playsinline id="bgVideo">
+        <source src="content/space.mp4" type="video/mp4">
+    </video>
+  <!-- HEADER -->
+  <header class="navbar">
+    <h1 class="logo">WeatherNow</h1>
+    <form class="form">
+    <input class="search" type="text" placeholder="Search city..." />
+    </form>
+  </header>
+
+  <!-- MAIN WEATHER -->
+  <main class="container">
+
+    <section class="current-weather">
+      <div>
+        <h2 class="city">New Delhi</h2>
+        <p class="date">Monday, 10 Feb</p>
+        <h1 class="temp">28°C</h1>
+        <p class="condition">Sunny</p>
+      </div>
+      <img class="imgg" src="https://openweathermap.org/img/wn/01d@2x.png" alt="weather" >
+    </section>
+
+    <!-- INFO CARDS -->
+    <section class="info">
+      <div class="card ">Humidity <span class="card1">45%</span></div>
+      <div class="card ">Wind <span class="card2">12 km/h</span></div>
+      <div class="card ">Pressure <span class="card3">1012 hPa</span></div>
+      <div class="card ">Visibility <span class="card4">Good</span></div>
+    </section>
+
+    <!-- FORECAST -->
+    <section class="forecast">
+      <h3>7-Day Forecast</h3>
+      <div class="forecast-row">
+        <div>Mon ☀️ 28° / 18°</div>
+        <div>Tue ☁️ 26° / 17°</div>
+        <div>Wed 🌧️ 24° / 16°</div>
+        <div>Thu ⛅ 27° / 18°</div>
+        <div>Fri ☀️ 29° / 19°</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 WeatherNow | Data Source: OpenWeather</p>
+  </footer>
+
+</body>
+<script src="script.js"></script>
+</html>
